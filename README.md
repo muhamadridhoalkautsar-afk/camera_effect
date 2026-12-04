@@ -74,7 +74,7 @@ Arahkan **kedua tangan** ke depan kamera hingga titik pada ibu jari dan jari tel
 
 ---
 
-## ⚙️ Kustomisasi / Tuning
+## Kustomisasi / Tuning
 
 Kamu bisa mengubah sensitivitas deteksi gestur langsung di bagian atas file `effect_camera.py`:
 - `MERGE_RATIO`: Batas jarak jari dianggap menyatu (default: `0.55`)
